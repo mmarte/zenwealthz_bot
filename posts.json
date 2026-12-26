@@ -15953,5 +15953,40 @@
       },
       "executed_at": "2026-12-26T17:54:53.916247+00:00"
     }
+  },
+  {
+    "id": "zen-20261226203245",
+    "status": "skipped",
+    "type": "insight",
+    "content": "The best financial habits are boring, repeatable, and easy to maintain.\n\nWhat is one money habit you want to improve this month?",
+    "created_at": "2026-12-26T20:32:45.928834+00:00",
+    "scheduled_at": "2026-12-26T20:32:45.928840+00:00",
+    "brand": "ZenWealthz",
+    "platforms": [
+      "facebook",
+      "x",
+      "instagram"
+    ],
+    "pub_result": {
+      "status": "skipped",
+      "post_id": "zen-20261226203245",
+      "platforms": {
+        "facebook": {
+          "status": "skipped",
+          "error": "Missing FB_PAGE_ID or FB_PAGE_TOKEN"
+        },
+        "x": {
+          "status": "skipped",
+          "platform": "x",
+          "error": "Missing X_BEARER_TOKEN"
+        },
+        "instagram": {
+          "status": "skipped",
+          "platform": "instagram",
+          "error": "Missing IG_USER_ID or IG_ACCESS_TOKEN"
+        }
+      },
+      "executed_at": "2026-12-26T20:32:46.086212+00:00"
+    }
   }
 ]
