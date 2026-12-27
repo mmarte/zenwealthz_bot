@@ -9658,5 +9658,26 @@
       }
     },
     "executed_at": "2026-12-27T18:20:14.079784+00:00"
+  },
+  {
+    "status": "skipped",
+    "post_id": "zen-20261227210954",
+    "platforms": {
+      "facebook": {
+        "status": "skipped",
+        "error": "Missing FB_PAGE_ID or FB_PAGE_TOKEN"
+      },
+      "x": {
+        "status": "skipped",
+        "platform": "x",
+        "error": "Missing X_BEARER_TOKEN"
+      },
+      "instagram": {
+        "status": "skipped",
+        "platform": "instagram",
+        "error": "Missing IG_USER_ID or IG_ACCESS_TOKEN"
+      }
+    },
+    "executed_at": "2026-12-27T21:09:54.460502+00:00"
   }
 ]
