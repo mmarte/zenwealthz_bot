@@ -16793,5 +16793,40 @@
       },
       "executed_at": "2027-01-01T20:39:49.069364+00:00"
     }
+  },
+  {
+    "id": "zen-20270101222927",
+    "status": "skipped",
+    "type": "insight",
+    "content": "Your money grows when your habits become automatic and predictable.\n\nWhat is one money habit you want to improve this month?",
+    "created_at": "2027-01-01T22:29:27.044763+00:00",
+    "scheduled_at": "2027-01-01T22:29:27.044770+00:00",
+    "brand": "ZenWealthz",
+    "platforms": [
+      "facebook",
+      "x",
+      "instagram"
+    ],
+    "pub_result": {
+      "status": "skipped",
+      "post_id": "zen-20270101222927",
+      "platforms": {
+        "facebook": {
+          "status": "skipped",
+          "error": "Missing FB_PAGE_ID or FB_PAGE_TOKEN"
+        },
+        "x": {
+          "status": "skipped",
+          "platform": "x",
+          "error": "Missing X_BEARER_TOKEN"
+        },
+        "instagram": {
+          "status": "skipped",
+          "platform": "instagram",
+          "error": "Missing IG_USER_ID or IG_ACCESS_TOKEN"
+        }
+      },
+      "executed_at": "2027-01-01T22:29:27.175492+00:00"
+    }
   }
 ]
